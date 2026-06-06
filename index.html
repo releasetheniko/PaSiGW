@@ -609,6 +609,25 @@
     line-height: 1.5;
   }
 
+  /* SOURCE BADGES */
+  .src {
+    display: inline-flex; align-items: center; gap: 4px;
+    padding: 2px 7px; border-radius: 3px; font-size: 10px; font-weight: 600;
+    letter-spacing: 0.05em; text-transform: uppercase; vertical-align: middle;
+    margin-left: 5px; white-space: nowrap;
+  }
+  .src-slide { background: rgba(74,96,128,0.12); color: var(--accent3); border: 1px solid rgba(74,96,128,0.25); }
+  .src-pdf { background: rgba(90,110,74,0.12); color: var(--accent2); border: 1px solid rgba(90,110,74,0.25); }
+  .src-both { background: rgba(139,69,19,0.1); color: var(--accent); border: 1px solid rgba(139,69,19,0.22); }
+  .src-pptx { background: rgba(122,64,96,0.1); color: var(--accent4); border: 1px solid rgba(122,64,96,0.22); }
+  .src::before { content: '▪'; font-size: 8px; }
+
+  .source-legend {
+    display: flex; gap: 14px; align-items: center; flex-wrap: wrap;
+    padding: 9px 14px; background: var(--bg2); border: 1px solid var(--border2);
+    border-radius: 6px; margin-bottom: 26px; font-size: 11.5px; color: var(--text2);
+  }
+
   hr.divider {
     border: none;
     border-top: 1px solid var(--border);
@@ -678,8 +697,13 @@
     </div>
   </div>
 
-  <div class="callout">
-    <div class="callout-label">Exam structure</div>
+  <div class="source-legend">
+    <strong>Source key:</strong>
+    <span class="src src-slide">Slides</span> = from lecture slides &nbsp;
+    <span class="src src-pdf">PDF</span> = from assigned readings &nbsp;
+    <span class="src src-both">Both</span> = appears in both slides and readings &nbsp;
+    <span class="src src-pptx">PPTX</span> = from guest lecture slides
+  </div>
     <div class="callout-text">Three parts: (1) ~5 multiple choice questions — 20% of grade; (2) open knowledge questions about concepts with examples — 30%; (3) short argumentative essay — 50%. Focus on understanding ideas and applying them, not memorizing dates or names. Re-take: 25 August 08:30 AM.</div>
   </div>
 
@@ -761,11 +785,163 @@
     <div class="meta-pills">
       <span class="meta-pill">Poststructuralism</span>
       <span class="meta-pill">Anthropology</span>
-      <span class="meta-pill">Besley 2001</span>
+      <span class="meta-pill">Besley 2001/02</span>
       <span class="meta-pill">Foucault</span>
-      <span class="meta-pill">Sri Lanka starting point</span>
+      <span class="meta-pill">De Saussure</span>
     </div>
   </div>
+
+  <div class="overview-card">
+    <h3>Mind Map</h3>
+    <div class="mind-map-grid">
+      <div class="mind-node"><div class="node-label">Poststructuralism</div><div class="node-text">Knowledge + power are entangled · Reality is discursively constructed · Challenges positivism and structuralism</div></div>
+      <div class="mind-node"><div class="node-label">Foucault</div><div class="node-text">Discourse · Discipline · Bio-power · Power as relational, not top-down command</div></div>
+      <div class="mind-node"><div class="node-label">Margins</div><div class="node-text">Study periphery not just centres · Emic not etic · Participant observation · Situated knowledge</div></div>
+      <div class="mind-node"><div class="node-label">Course concepts</div><div class="node-text">Sovereignty · Nation · State · Citizenship · Borders — studied as discursive constructs with material effects</div></div>
+    </div>
+  </div>
+
+  <div class="content-block">
+    <h3>What is Poststructuralism? <span class="src src-both">Both</span></h3>
+    <div class="def-box">
+      <div class="def-label">Core definition (Besley, 2002: 5)</div>
+      <div class="def-text">A theoretical perspective "concerning the relationship between human beings, the world, and the practice of making and reproducing meanings." Focused on the "ways words legitimately relate to each other," in the conviction that our world consists of representations — there is no original or real representation outside of discourse.</div>
+    </div>
+    <div class="fact-list">
+      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Power emerges from relational structures between people</strong> <span class="src src-slide">Slides</span> — and these relationships also shape our knowledge. Who we are (identity, who we perceive ourselves to be) is a function of these relations. We are subjects. Our ability to act (agency) is therefore always constrained.</div></div>
+      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Poststructuralism sits at the intersection</strong> <span class="src src-slide">Slides</span> of structuralism (there is an absolute reality, but things are embedded in relational structures) and interpretivism. Against positivism ("I am sure of it, my data proves it") and against purely rationalist individualism.</div></div>
+    </div>
+    <div class="compare-grid">
+      <div class="compare-col c1">
+        <h4>What it challenges <span class="src src-slide">Slides</span></h4>
+        <ul>
+          <li>Positivism: the idea of one objective reality provable by data</li>
+          <li>Structuralism: the idea that social life is determined by fixed underlying structures</li>
+          <li>Individualism: individuals as autonomous rational agents</li>
+          <li>Neutral academic knowledge: all claims reflect a power-laden position</li>
+        </ul>
+      </div>
+      <div class="compare-col c2">
+        <h4>What it proposes <span class="src src-slide">Slides</span></h4>
+        <ul>
+          <li>Knowledge constructed through discourse — language "does things"</li>
+          <li>Power is relational and productive, not just a command from above</li>
+          <li>People are subjects produced by power relations, not pre-given agents</li>
+          <li>Concepts like "sovereignty" are themselves political — representations, not neutral descriptions</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="content-block">
+    <h3>Where Does Poststructuralism Come From? <span class="src src-slide">Slides</span></h3>
+    <p>Poststructuralism is a response to structuralism — but it radicalized the structuralist insight about the relational nature of meaning.</p>
+    <div class="fact-list">
+      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Structural linguistics (Ferdinand de Saussure, 1857–1913):</strong> There is nothing inherent to a tree that makes us call it "tree." The meaning of words is arbitrary — what matters is the relational structure in which a word is embedded, not an inherent link between word and thing. Every word is a concept that refers to other concepts. There is no objective end to this citational cycle. In fact, there is no meaning outside of the words.</div></div>
+      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>From structuralism to poststructuralism:</strong> Structuralism said "there is an absolute reality, but things are embedded in relational structures." Poststructuralism goes further: not reality + representation (of reality), but 'reality' as itself a product of representation — therefore everything is representation. Think of contested concepts like "society" or "media" — their referents shift constantly through use.</div></div>
+      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Structural Marxism contributed too:</strong> How structural material relations of labour and capital shape society — but poststructuralism challenged Marxism's claim to have found the "real" underlying structure.</div></div>
+    </div>
+  </div>
+
+  <div class="content-block">
+    <h3>Four Questions Structuring the Lecture <span class="src src-slide">Slides</span></h3>
+    <div class="fact-list">
+      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>I. What is poststructuralism?</strong> — A theoretical perspective about the relationship between humans, the world, and the making of meanings. Power + knowledge are inseparable (Foucault's key insight). Our identity and agency are always constituted through these relations.</div></div>
+      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>II. Where does it come from?</strong> — From structural linguistics (Saussure), structural Marxism, and humanities critiques. Radicalized into the claim that 'reality' is itself a product of representation.</div></div>
+      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>III. What does it matter?</strong> — Poststructuralism is hugely influential in large parts of social science and the humanities. It reframes what we study and how — shifting from "what is sovereignty?" to "how is sovereignty produced and reproduced through practices?"</div></div>
+      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>IV. What are the implications for this course?</strong> — The five concepts (sovereignty, nation, state, citizenship, borders) are treated as discursive constructs that "do things." They are relational, infused with power, and their meaning is contested. They can be studied through their effects, not just their formal definitions.</div></div>
+    </div>
+  </div>
+
+  <div class="content-block">
+    <h3>Foucault's Contribution <span class="src src-both">Both</span></h3>
+    <div class="fact-list">
+      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Discourse:</strong> Not just language but systems of knowledge that define what can be said, thought, or done. Discourses produce "truth" — not reveal it. They have material effects.</div></div>
+      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Discipline (Discipline &amp; Punish, 1975):</strong> Power that works through the body at the individual level. Prisons, schools, hospitals transform people into docile subjects — the "micro-physics of power." Not "I make you do this" but power shaping how you move, sit, speak. <span class="src src-slide">Slides</span></div></div>
+      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Bio-power:</strong> Power extended to whole populations — managing life, reproduction, health at a societal scale. Both those who "use" power and those "over whom it is used" are subjects of power relations. Bio-power extends discipline to society as a whole. <span class="src src-slide">Slides</span></div></div>
+      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Agency debate:</strong> <span class="src src-slide">Slides</span> The course explicitly asks: with what reasoning could we conclude that poststructuralism leaves NO space for agency? And with what reasoning could we conclude it DOES leave space for agency? (Answer: where there is power, there is resistance — agency is constrained but not eliminated.)</div></div>
+    </div>
+  </div>
+
+  <div class="content-block">
+    <h3>Thinking from the Margins <span class="src src-slide">Slides</span></h3>
+    <p>The course deliberately shifts the vantage point away from formal institutions and major power centres to peripheral, everyday, and subaltern perspectives.</p>
+    <div class="compare-grid">
+      <div class="compare-col c1">
+        <h4>Studying at the macro level</h4>
+        <ul>
+          <li>Globalisation, international organisations</li>
+          <li>Western states, capitals</li>
+          <li>Laws, policies, formal statements, official frameworks</li>
+          <li>What is typically studied and privileged in mainstream IR</li>
+        </ul>
+      </div>
+      <div class="compare-col c2">
+        <h4>Studying from the margins</h4>
+        <ul>
+          <li>Micro level: bureaucratic practices, implementation level</li>
+          <li>Global periphery: Global South, de facto states, borderlands</li>
+          <li>"Everyday" interactions with the state, informal networks</li>
+          <li>Political rituals and religious qualities of the state</li>
+        </ul>
+      </div>
+    </div>
+    <div class="fact-list">
+      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Himalayan India — the leopard case:</strong> <span class="src src-slide">Slides</span> Studying the state from a village in Uttarakhand with a "leopard problem" reveals how state laws and bureaucracies actually work (vs. how they are supposed to work, vs. how they are presented to be working). Fights of paper, classifications, terminologies, and the spectacle and performance of state power all become visible from this vantage point.</div></div>
+      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Greek asylum system — the pink card (Cabot):</strong> <span class="src src-slide">Slides</span> The "pink card" issued to asylum seekers in Greece takes on unpredictable meanings with indeterminate effects, disrupting the regulatory functions of the asylum procedure. Documents are supposed to create legibility but actually create ambiguity — "to govern means to govern things" (Foucault 2009); but things govern in unexpected ways.</div></div>
+    </div>
+  </div>
+
+  <div class="content-block">
+    <h3>Anthropology as Method <span class="src src-slide">Slides</span></h3>
+    <div class="compare-grid">
+      <div class="compare-col c1">
+        <h4>Key methodological commitments</h4>
+        <ul>
+          <li>Situated knowledge — researcher acknowledges their position</li>
+          <li>Participant observation — extended presence in the field</li>
+          <li>Emic concepts — insider's perspective, not imposed categories</li>
+          <li>Interview people as experts, not "informants"</li>
+          <li>Subaltern, postcolonial, and feminist angles often central</li>
+        </ul>
+      </div>
+      <div class="compare-col c2">
+        <h4>Emic vs. etic distinction</h4>
+        <ul>
+          <li>Emic = concepts from the inside, how people categorize their own world</li>
+          <li>Etic = concepts imposed by the researcher from outside</li>
+          <li>Problem: categories like "state," "citizen," "rebel" may not map onto lived realities</li>
+          <li>Best research holds both in tension — starts with the emic</li>
+          <li>Connects to poststructuralism: our analytical categories have political effects</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="exam-section">
+    <h3>Practice &amp; Exam Questions</h3>
+    <div class="exam-q mc">
+      <div class="q-type">Multiple Choice · likely type</div>
+      <div class="q-text">Poststructuralism challenges positivism by arguing that: (a) data always speaks for itself; (b) knowledge is produced through discourse and inseparable from power; (c) structures determine all social outcomes; (d) individual agency is the primary unit of analysis.</div>
+      <button class="hint-btn" onclick="toggleHint(this)"><span class="hint-arrow">▶</span> Hint for an answer</button>
+      <div class="hint-answer">Answer: (b). Poststructuralism holds that knowledge is constructed through discourse — language and categorization systems that are always entangled with power relations. It does not accept that reality is neutrally readable through data (positivism) or determined by deep structures (structuralism). Key: Besley's definition — "the conviction that our world consists of representations. There is no original or real representation" (outside of discourse). Power emerges from the relational structures between people, shaping both our knowledge and our identity.</div>
+    </div>
+    <div class="exam-q knowledge">
+      <div class="q-type">Knowledge Question</div>
+      <div class="q-text">What does it mean to study politics "from the margins"? Illustrate with one example from the course introduction.</div>
+      <button class="hint-btn" onclick="toggleHint(this)"><span class="hint-arrow">▶</span> Hint for an answer</button>
+      <div class="hint-answer">Studying from the margins means shifting the vantage point away from formal institutions and major power centres (parliament, capital cities, official policies) to peripheral, everyday, and subaltern perspectives. The micro level, the global periphery, the informal and everyday. Example: the Greek pink card case (Cabot) — the asylum procedure as seen through the identity document issued to asylum seekers in Greece. Looking here reveals how documents "govern" people in ways official procedures don't capture — they take on "unpredictable meanings with indeterminate effects," exposing that the state is not the coherent bureaucratic actor it claims to be. Or: the Himalayan village with the leopard problem — state sovereignty appears as fights over paper, classifications, and spectacle rather than as abstract authority. Source: both from slides.</div>
+    </div>
+    <div class="exam-q essay">
+      <div class="q-type">Essay Question</div>
+      <div class="q-text">Explain how Foucault's concept of power differs from a commonsense understanding of "who has power." What are the implications for how we study political phenomena like the state or citizenship?</div>
+      <button class="hint-btn" onclick="toggleHint(this)"><span class="hint-arrow">▶</span> Hint for an answer</button>
+      <div class="hint-answer">Common sense: power = command ("I make you do this") — power is possessed and exercised by identifiable actors. Foucault: power is relational and productive — it operates through discourse, discipline, and bio-power. Power doesn't just repress but constitutes subjects: it shapes how people move, think, feel, see themselves. It is omnipresent — "both those who supposedly 'use' power and those 'over whom it is used'" are subjects. Implication 1: the state is not a freestanding actor that has and exercises power, but an effect produced through everyday practices of spatial organization, documentation, surveillance (Mitchell). Implication 2: citizenship is not a neutral legal status but a power-laden category that includes/excludes, normalizes/stigmatizes. Studying these requires attending to the margins where the constitutive work of power becomes visible — where the "normal" breaks down and its constructedness is exposed. De Saussure's structural linguistics provides the intellectual foundations: if words refer only to other words in a relational structure, then "sovereignty" or "citizen" do not refer to pre-existing realities but constitute what they purport to describe. Source: slides + Besley PDF.</div>
+    </div>
+  </div>
+</div>
+
+
 
   <div class="overview-card">
     <h3>Mind Map</h3>
@@ -881,6 +1057,223 @@
 
 <!-- SESSION 2 -->
 <div class="section" id="s2">
+  <div class="hero">
+    <div class="lecture-badge">Session 02 · 13 Feb 2026</div>
+    <h2>Sovereignty, Nation, State</h2>
+    <p class="subtitle">Defining the three core concepts — then asking whether they really fit together, whether they are the same everywhere, and whether they are real or discursive.</p>
+    <div class="meta-pills">
+      <span class="meta-pill">Hinsley 1986</span>
+      <span class="meta-pill">Agnew 2005</span>
+      <span class="meta-pill">Smith 1995</span>
+      <span class="meta-pill">Gellner 1983</span>
+      <span class="meta-pill">Renan 1882</span>
+      <span class="meta-pill">Weber</span>
+      <span class="meta-pill">Mitchell 1991</span>
+      <span class="meta-pill">Beverley 2020</span>
+    </div>
+  </div>
+
+  <div class="overview-card">
+    <h3>Four Questions Structuring the Session <span class="src src-slide">Slides</span></h3>
+    <div class="mind-map-grid">
+      <div class="mind-node"><div class="node-label">Q1 — Definitions</div><div class="node-text">What do sovereignty, nation, and state actually mean? (Multiple competing definitions)</div></div>
+      <div class="mind-node"><div class="node-label">Q2 — Convergence</div><div class="node-text">They are co-constitutive — but do they always go together? (No — Westphalia as idealized origin, not reality)</div></div>
+      <div class="mind-node"><div class="node-label">Q3 — Universality</div><div class="node-text">Are they the same thing everywhere and at all times? (No — colonial legacies, sovereignty regimes, Beverley)</div></div>
+      <div class="mind-node"><div class="node-label">Q4 — Ontology</div><div class="node-text">Are they real manifestations of order, or discursive projections? (Both — and the two make each other)</div></div>
+    </div>
+  </div>
+
+  <div class="content-block">
+    <h3>What is Sovereignty? <span class="src src-slide">Slides</span></h3>
+    <div class="quote-box">
+      <blockquote>"Final and absolute political authority in the political community."</blockquote>
+      <div class="quote-attr">Hinsley (1986) — from slides</div>
+    </div>
+    <div class="quote-box">
+      <blockquote>"Unlimited and indivisible rule by a state over a territory and the people in it."</blockquote>
+      <div class="quote-attr">Agnew (2005) reviewing the dominant literature — from slides</div>
+    </div>
+    <div class="fact-list">
+      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Hobbes (Leviathan, 1651):</strong> <span class="src src-slide">Slides</span> Right and power of a governing body over itself, without external interference. The sovereign establishes internal order to tame the "state of nature." But in practice, absolutism was never as absolute as it claimed to be.</div></div>
+      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Rousseau (Social Contract, 1762):</strong> <span class="src src-slide">Slides</span> Sovereignty embodied by citizens — a contract between citizens and government. Popular sovereignty: the people are the source of legitimate authority. But "in reality violence was (and is!) crucial to the idea and practice of sovereignty."</div></div>
+      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>The Peace of Westphalia (1648):</strong> <span class="src src-slide">Slides</span> The foundational moment in IR's narrative of sovereignty. Each state is sovereign over its people and territory; states should not interfere with each other. Foundation of international law. Led to Weber's monopoly of violence, then to the 19th/20th century rise of nationalism and the nation-state. BUT this is an idealized origin story — the map is a fallacy.</div></div>
+    </div>
+    <div class="callout">
+      <div class="callout-label">Critical point from slides</div>
+      <div class="callout-text">"Despite the beautiful liberal ideas of self-determination and the diplomacy of mutually recognised states, sovereignty is not some sort of natural and legitimate bedrock to the global order. It is first and foremost a result of violence and/or historical accidents. It came to be, and was then legitimised and naturalised afterwards."</div>
+    </div>
+  </div>
+
+  <div class="content-block">
+    <h3>British Sovereignty — Violence Not Self-Determination <span class="src src-slide">Slides</span></h3>
+    <p>A case study from the slides to illustrate the point about violence as the origin of sovereignty — not the democratic ideal of self-determination. (Klem references the Monty Python Holy Grail scene on sovereignty legitimacy.)</p>
+    <div class="fact-list">
+      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text">The origins of British sovereignty are not democratic and not based on self-determination. They are based on violence, and a set of myths mixed with Christianity, where the referent of sovereignty was: first God → then the king → then parliament → then (at long last) "the people."</div></div>
+      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Key inversion:</strong> "The sovereign state did not derive from the nation, but the other way around!" — the state came first, through conquest and violence; then the nation was produced as the state's legitimizing story.</div></div>
+      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text">Ireland and Brexit show that foundational questions about British sovereignty remain unresolved today — the Westphalian ideal of a fully sovereign, territorially coherent nation-state is continuously challenged from within.</div></div>
+    </div>
+  </div>
+
+  <div class="content-block">
+    <h3>Agnew's Sovereignty Regimes <span class="src src-pdf">PDF</span></h3>
+    <p>Agnew (2005) argues that sovereignty is neither inherently territorial nor exclusively organized on a state-by-state basis. He identifies four "sovereignty regimes" based on combinations of central state authority (legitimate despotic power) and degree of political territoriality (infrastructural power):</p>
+    <div class="compare-grid">
+      <div class="compare-col c1">
+        <h4>Classic regime</h4>
+        <ul>
+          <li>High central authority + high territoriality</li>
+          <li>The Westphalian ideal</li>
+          <li>Example: major Western nation-states</li>
+          <li>Currency example: strong independent currency (like USD)</li>
+        </ul>
+      </div>
+      <div class="compare-col c2">
+        <h4>Globalist regime</h4>
+        <ul>
+          <li>Low central authority + high territoriality</li>
+          <li>Territory maintained but authority partly ceded</li>
+          <li>Example: EU member states, dollarized economies</li>
+          <li>Currency: shared currency (Euro) or formal monetary union</li>
+        </ul>
+      </div>
+    </div>
+    <div class="compare-grid">
+      <div class="compare-col c3">
+        <h4>Integrative regime</h4>
+        <ul>
+          <li>High central authority + low territoriality</li>
+          <li>Authority exercised transnationally</li>
+          <li>Example: US global hegemony, supranational bodies</li>
+          <li>Currency: transnational currency influence</li>
+        </ul>
+      </div>
+      <div class="compare-col c4">
+        <h4>Imperialist / Dependent regime</h4>
+        <ul>
+          <li>Low central authority + low territoriality</li>
+          <li>Formal statehood but constrained in practice</li>
+          <li>Example: many postcolonial states, protectorates</li>
+          <li>Currency: substitute/dollarized currencies</li>
+        </ul>
+      </div>
+    </div>
+    <div class="callout">
+      <div class="callout-label">Agnew's key argument (PDF)</div>
+      <div class="callout-text">The dominant Westphalian model of state sovereignty is "deficient as it has long been for understanding the realities of world politics" — it ignores the hierarchy of states and sources of authority other than states, and mistakenly treats territory as the invariable expression of sovereignty. De facto sovereignty is all there is — there is no pure de jure sovereignty from which de facto is a "lapse or anomaly." (The US denying rights to Guantánamo detainees is a perfect example of de jure claims detached from territorial reality.)</div>
+    </div>
+  </div>
+
+  <div class="content-block">
+    <h3>What is a Nation? <span class="src src-slide">Slides</span></h3>
+    <div class="compare-grid">
+      <div class="compare-col c1">
+        <h4>Anthony Smith (1995)</h4>
+        <ul>
+          <li>"A named population sharing a historic territory, common myths and historical memories, a mass public culture, a common economy and common legal rights and duties for its members."</li>
+          <li>Emphasizes objective cultural and historical markers</li>
+        </ul>
+      </div>
+      <div class="compare-col c2">
+        <h4>Ernest Renan (1882)</h4>
+        <ul>
+          <li>"A nation is a soul, a spiritual principle."</li>
+          <li>Based on: past shared memory + present consent ("daily plebiscite")</li>
+          <li>Continuously reproduced through shared will, not just historical fact</li>
+        </ul>
+      </div>
+    </div>
+    <div class="compare-grid">
+      <div class="compare-col c3">
+        <h4>Ernest Gellner (1983)</h4>
+        <ul>
+          <li>"Nationalism is a political principle that holds that the political and national unit should be congruent."</li>
+          <li>Key inversion: nationalism → nation (not nation → nationalism)</li>
+          <li>Modern state-making and mass culture produce nationalism, which produces the experience of a nation</li>
+          <li>"An anonymous impersonal society, with mutually sustainable atomised individuals, held together above all by a shared culture"</li>
+        </ul>
+      </div>
+      <div class="compare-col c4">
+        <h4>Benedict Anderson (1983)</h4>
+        <ul>
+          <li>Nations as "imagined political communities — imagined as both inherently limited and sovereign"</li>
+          <li>Imagined because members never know most fellow-members</li>
+          <li>But not fake: "nearly all communities are to some degree imagined" — representations are real in that people experience them, they have material roots, and they "do" things</li>
+          <li>Print capitalism as key mechanism: unified language, common political views, national community</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="content-block">
+    <h3>What is the State? <span class="src src-slide">Slides</span></h3>
+    <div class="fact-list">
+      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Weber (1919):</strong> "A state is a human community that (successfully) claims the monopoly of the legitimate use of physical force within a given territory." Key: "successfully," "claims," "legitimate" — the state is defined by its claim, not an inherent property.</div></div>
+      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Jellinek (1900) — Three elements:</strong> A defined territory + a permanent population + government institutions exercising authority over both. This is the basis of the Montevideo Convention criteria for statehood in international law.</div></div>
+      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Kelsen (1934):</strong> The state as the personification of law — "not a state that makes law; the two are one and the same." The state is a legal order, a system of norms that regulates behaviour through foundational norms and coercive rules.</div></div>
+      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Engels / Marxist perspective:</strong> "The state is nothing but a machine for the oppression of one class by another, and indeed in the democratic republic no less than in the monarchy." (Engels, 1891) — the state is not neutral.</div></div>
+      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Mitchell (1991) — Poststructuralist:</strong> <span class="src src-pdf">PDF</span> The state "should be examined not as an actual structure, but as the powerful, metaphysical effect of practices that make such structures appear to exist" (p.94). The state is an effect of "spatial organization, temporal arrangement, functional specification, and supervision and surveillance." The state/society boundary is internal — produced, not given. "The nation state as an almost transcendental entity... more than the sum of the everyday activities that constitute it, appearing as a structure containing and giving order and meaning to people's lives" (p.94).</div></div>
+    </div>
+  </div>
+
+  <div class="content-block">
+    <h3>Do They Converge? And Are They Universal? <span class="src src-slide">Slides</span></h3>
+    <p>The three concepts are co-constitutive — but they do NOT always converge, and they are NOT universal or the same everywhere.</p>
+    <div class="fact-list">
+      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Non-convergences abound:</strong> Nations without states (Kurds, Palestinians, Catalans before 2017), states without nations (many post-colonial states with colonial-era borders), sovereignty claims without control (failed states, de facto states). "There are all kinds of non-convergences."</div></div>
+      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Westphalia as idealized origin:</strong> The peace treaty of 1648 is often cited as the foundation of the sovereign state system. But colonial "exceptions" to this were everywhere — colonized peoples were excluded from the principle of self-determination for centuries.</div></div>
+      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Self-determination paradox:</strong> Post-WWI (Wilson) and post-WWII (UN Charter) self-determination principles applied unevenly. Nations entitled to sovereignty — "subject to mutual recognition" and vice versa. This circular logic means some nations get recognized and others don't, based on power, not principle.</div></div>
+    </div>
+  </div>
+
+  <div class="content-block">
+    <h3>Colonial Critique of Monistic Sovereignty (Beverley, 2020) <span class="src src-pdf">PDF</span></h3>
+    <p>The dominant view is that sovereignty is "monistic" — singular, zero-sum, the nation-state as the political end-station of history. But this misrepresents colonial and post-colonial realities. Beverley focuses on colonial India to make the argument.</p>
+    <div class="fact-list">
+      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>The colonial landscape was complex:</strong> Subimperial states (Indian princely states), uncolonized states (Siam, Ethiopia, Iran), frontiers and borderlands. "Princely states" and "indirect rule" are terms that embed a Eurocentric vision — they imply South Asian dynasties as inevitably not-quite-sovereign, under British tutelage.</div></div>
+      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>The scholarly narrative reproduces the colonial one:</strong> Academic analysis depicting 19th century British rule as spreading comprehensively across India — with an implied teleology of British colonial authority — corroborates the colonial state's own self-description. The key point is not that this is how colonial officers thought, but that these terms shape academic analysis and public discourse today.</div></div>
+      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Alternative:</strong> Take the alternatives seriously — both as models for analysis and as credible source material. Diverse genealogies of today's sovereign states leave them with different legacies. India's federal and plurinational state emerged from a complex colonial mosaic, not a clean nation → state trajectory.</div></div>
+    </div>
+  </div>
+
+  <div class="content-block">
+    <h3>Key Authors</h3>
+    <div class="authors-grid">
+      <span class="author-chip">Hinsley (1986) — sovereignty <span class="src src-slide">Slides</span></span>
+      <span class="author-chip">Agnew (2005) — sovereignty regimes <span class="src src-pdf">PDF</span></span>
+      <span class="author-chip">Smith (1995) — nation <span class="src src-slide">Slides</span></span>
+      <span class="author-chip">Gellner (1983) — nationalism <span class="src src-slide">Slides</span></span>
+      <span class="author-chip">Renan (1882) — nation as daily plebiscite <span class="src src-slide">Slides</span></span>
+      <span class="author-chip">Anderson (1983) — imagined communities <span class="src src-pdf">PDF</span></span>
+      <span class="author-chip">Weber — state monopoly of violence <span class="src src-slide">Slides</span></span>
+      <span class="author-chip">Mitchell (1991) — state as effect <span class="src src-pdf">PDF</span></span>
+      <span class="author-chip">Beverley (2020) — colonial critique <span class="src src-pdf">PDF</span></span>
+    </div>
+  </div>
+
+  <div class="exam-section">
+    <h3>Practice &amp; Exam Questions</h3>
+    <div class="exam-q mc">
+      <div class="q-type">Multiple Choice · likely type</div>
+      <div class="q-text">According to Gellner, what is the relationship between nationalism and the nation? (a) Nations naturally develop nationalism; (b) Nationalism is an expression of pre-existing national identity; (c) Nationalism creates the experience of there being a nation; (d) Nations and nationalism are independent phenomena.</div>
+      <button class="hint-btn" onclick="toggleHint(this)"><span class="hint-arrow">▶</span> Hint for an answer</button>
+      <div class="hint-answer">Answer: (c). Gellner's key inversion: it is NOT that a pre-existing nation develops nationalist sentiment. Rather, the modern condition of state-making and mass culture produces nationalism as a political principle (the demand for political and national congruence), which then produces the experience of there being a nation. "Nationalism is primarily a political principle" — it's a modern demand, not an ancient feeling. This connects to Anderson: print capitalism creates the imagination of a national community; the nation is an effect of modern communication and state infrastructure, not its cause. Source: slides.</div>
+    </div>
+    <div class="exam-q knowledge">
+      <div class="q-type">Knowledge Question</div>
+      <div class="q-text">How does Timothy Mitchell (1991) understand "the state"? How does this differ from more conventional understandings?</div>
+      <button class="hint-btn" onclick="toggleHint(this)"><span class="hint-arrow">▶</span> Hint for an answer</button>
+      <div class="hint-answer">Conventional (Weberian/Jellinek): the state is a real structure — territory + population + monopoly of violence. A freestanding actor. Mitchell's poststructuralist reframing (from the PDF): the state "should be examined not as an actual structure, but as the powerful, metaphysical effect of practices that make such structures appear to exist" (p.94). The state/society boundary is not external but internal — "within the network of institutional mechanisms" (p.90). The state is an effect of spatial organization, temporal arrangement, functional specification, and surveillance. There are actors and networks straddling the state-society divide; one of their main effects is the idea of a state as separate from society. This matters because it shifts the question from "what does the state do?" to "how is the state continuously reproduced as an apparently self-evident entity?" — consistent with the poststructuralist approach of session 1. Source: Mitchell PDF.</div>
+    </div>
+    <div class="exam-q essay">
+      <div class="q-type">Essay Question</div>
+      <div class="q-text">Sovereignty, nation, and state are often treated as co-constitutive concepts that naturally go together. Critically assess this assumption, drawing on at least two authors from Session 2.</div>
+      <button class="hint-btn" onclick="toggleHint(this)"><span class="hint-arrow">▶</span> Hint for an answer</button>
+      <div class="hint-answer">The Westphalian ideal: one nation + territory + state + sovereign authority = legitimate political order. But this convergence is historically contingent and normatively problematic. Klem's point from slides: "sovereignty is first and foremost a result of violence and/or historical accidents" — it came to be, and was then legitimised afterwards. British sovereignty: did NOT derive from the nation; rather, state violence preceded and produced the nation. Beverley (PDF): sovereignty was never monistic — the colonial world had multiple overlapping sovereign forms (princely states, frontiers, imperial hierarchies) which the dominant historiography systematically erases by treating non-European sovereignty as "not-quite-sovereign." Agnew (PDF): de facto sovereignty is all there is — no pure de jure sovereignty from which de facto is a lapse. Four sovereignty regimes show enormous variation in how authority and territoriality combine. Anderson (PDF for session 3 reading but mentioned in S2): nations are "imagined" — not natural communities but constructed through print capitalism and state formation. The "nation" that grounds the nation-state is itself an effect of state-making. Mitchell: the state itself is not a real actor but an effect of practices. Conclusion: sovereignty, nation, and state do not simply converge — they are contingent constructs, continuously reproduced, often in tension, and never universal.</div>
+    </div>
+  </div>
+</div>
+
+
   <div class="hero">
     <div class="lecture-badge">Session 02 · 13 Feb 2026</div>
     <h2>Sovereignty, Nation, State</h2>
@@ -1036,6 +1429,168 @@
     <div class="meta-pills">
       <span class="meta-pill">Isin 2009 — acts of citizenship</span>
       <span class="meta-pill">Brubaker 2015</span>
+      <span class="meta-pill">Chatterjee 1993</span>
+      <span class="meta-pill">Anderson 1983</span>
+      <span class="meta-pill">Cooper 2018</span>
+      <span class="meta-pill">Das — citizenship as claim</span>
+      <span class="meta-pill">Ochoa Espejo 2020</span>
+    </div>
+  </div>
+
+  <div class="overview-card">
+    <h3>Mind Map</h3>
+    <div class="mind-map-grid">
+      <div class="mind-node"><div class="node-label">Citizenship</div><div class="node-text">Not homogenous · Not binary · Not a fixed status but a contingent claim (Das) · Multiple and layered</div></div>
+      <div class="mind-node"><div class="node-label">Acts of Citizenship</div><div class="node-text">Isin: ask not "who is a citizen?" but "what makes a citizen?" — deeds through which people constitute themselves as rights-bearing subjects</div></div>
+      <div class="mind-node"><div class="node-label">Borders</div><div class="node-text">Desert island model (division/exclusion) vs. watershed model (connection/entitlement) · Ochoa Espejo</div></div>
+      <div class="mind-node"><div class="node-label">Migration paradoxes</div><div class="node-text">Stricter borders → more illicit trade (higher profits) · More people staying rather than going back</div></div>
+    </div>
+  </div>
+
+  <div class="content-block">
+    <h3>Revisiting the Nation — Anderson &amp; His Critics <span class="src src-pdf">PDF</span></h3>
+    <p>The session revisits the nation question from S2 through the debate between Anderson, Chatterjee, and Brubaker — asking whether national imagination can be freed from its European colonial trappings.</p>
+    <div class="fact-list">
+      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Anderson (1983) — imagined communities:</strong> Nation = "an imagined political community — imagined as both inherently limited and sovereign." Imagined (members don't know each other), community (deep horizontal comradeship), limited (demarcated from others), sovereign (imagines itself as free). Print capitalism creates simultaneity and national community — "in Europe and the USA, and then spreading through the colonial world."</div></div>
+      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Chatterjee (1993) — the anti-colonial critique: <span class="src src-pdf">PDF</span></strong> "If nationalisms in the rest of the world have to choose their imagined community from certain 'modular' forms already made available to them by Europe and the Americas, what do they have left to imagine? Even our imagination must be forever colonized." Scholarship on nationalism has been "hopelessly prejudiced" — treating European nationalism as a "gift to the world" that others can only imitate.</div></div>
+      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Chatterjee's counter-argument:</strong> In India, anticolonial nationalism "creates its own domain of sovereignty within colonial society well before it begins its political battle with the imperial power." There were spaces that escaped British control (the spiritual sphere, family life). Many languages and competing struggles. Cultural forms that were modern and national yet recognizably different from Western forms. "There is not one modernity but many."</div></div>
+      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Brubaker (2015) — politics of membership: <span class="src src-pdf">PDF</span></strong> A single modernity but diverse modalities of nationalism. The nation is more contingent, more contested — "an idealised ideal and the jostling around it." "The continuous politics of membership": never fixed — shifting borders (aftermath of empire), people on the move (migration), tensions between ethno-cultural nationality and legal citizenship. Nationalism as a "highly flexible idiom" that endures and circulates across the globe, adapting to diverse contexts.</div></div>
+    </div>
+    <div class="callout green">
+      <div class="callout-label">Synthesis (from slides)</div>
+      <div class="callout-text">Nations cannot be reduced to ethnicity or race, but in the collective imagination and in the "politics of membership," these notions often continue to play a role. There is something global about nationalism as a modern phenomenon. But we must free it from the clutches of European colonialism. There is always flux and movement — the discourse of nationalism is very pliable.</div>
+    </div>
+  </div>
+
+  <div class="content-block">
+    <h3>What is Citizenship? <span class="src src-slide">Slides</span></h3>
+    <p>The standard view: the citizen is a documented legal person with rights and duties, a person entitled to political representation, and a member of a nation (an imagined ethnic/cultural community). This convergence is again assumed — but the course challenges it.</p>
+    <div class="fact-list">
+      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Standard citizenship implies:</strong> Demarcation of the citizenry (who is part of it or not; who gets to join or is expelled) AND an implied statement of equality (despite differentiations, citizens are fundamentally equal). Both aspects are contested in practice.</div></div>
+      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Citizenship is not homogenous (and often not equal):</strong> Different categories of legal residence (citizens, naturalized, EU citizens, permanent residents, refugees, stateless persons) create enormously different rights and vulnerabilities. "Not singular, but multiple and layered."</div></div>
+      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Citizenship is not binary:</strong> Not a fixed status but a contingent claim (Veena Das). In Delhi slums, Indian citizens with formal entitlements continuously "jockey for position" — getting a water well in the name of public health, getting a registered address through electricity access. Legal/formal and illegal/informal become intertwined.</div></div>
+    </div>
+  </div>
+
+  <div class="content-block">
+    <h3>Cooper (2018) — Citizenship as Struggle <span class="src src-pdf">PDF</span></h3>
+    <p>Frederick Cooper complicates and nuances the story of citizenship:</p>
+    <div class="fact-list">
+      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Citizenship as a "bundle of rights and obligations in relation to a political entity"</strong> — not just the national state. Citizenship has existed in relation to empires, city-states, local authorities, regional bodies (like the EU).</div></div>
+      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Citizenship as struggle over political belonging</strong> in relation to societal diversity and inequality. Historically, citizenship has assumed many layers and forms — and that holds true today. "Imperial citizenship" gave different rights to different categories of colonial subjects within the same empire — formally included, substantively unequal.</div></div>
+      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Imperial citizenship (contemporary forms):</strong> The legacies of colonial citizenship regimes persist — different kinds of colonies within one empire yielded different citizenship categories, whose inequalities continue to shape postcolonial states and migration regimes.</div></div>
+    </div>
+  </div>
+
+  <div class="content-block">
+    <h3>Acts of Citizenship (Engin Isin, 2009) <span class="src src-pdf">PDF</span></h3>
+    <div class="def-box">
+      <div class="def-label">Key concept</div>
+      <div class="def-text">Acts of citizenship are those deeds by which actors constitute themselves (and others) as subjects of rights. Through activism and positioning, people bring themselves into being as citizens, even without formal status.</div>
+    </div>
+    <div class="quote-box">
+      <blockquote>"Ask not: 'who is a citizen?' But: 'what makes a citizen?'"</blockquote>
+      <div class="quote-attr">Engin Isin (2009) — from slides &amp; PDF</div>
+    </div>
+    <div class="fact-list">
+      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Historical examples: <span class="src src-slide">Slides</span></strong> The Montgomery Bus Boycott (civil rights); suffragette activism (feminist struggle). People excluded from full citizenship performing citizenship through collective action.</div></div>
+      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Contemporary examples: <span class="src src-slide">Slides</span></strong> Refugee and sans papier activism; right-claims by indigenous movements in Australia and Canada. People who are "not a full legal subject before the law and who lack full citizenship rights, who bring themselves into being as citizens (of some sort)."</div></div>
+      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Through their activism and positioning, refugees may construct themselves as right-bearing subjects</strong> — this connects to later sessions (LTTE, Cyprus, Brazil) where citizenship is performed or claimed rather than simply conferred.</div></div>
+    </div>
+  </div>
+
+  <div class="content-block">
+    <h3>What is a Border? Two Models (Ochoa Espejo, 2020) <span class="src src-pdf">PDF</span></h3>
+    <div class="compare-grid">
+      <div class="compare-col c1">
+        <h4>Desert Island Model (dominant) <span class="src src-slide">Slides</span></h4>
+        <ul>
+          <li>Territory is found and claimed — like an island</li>
+          <li>Two distinct peoples separated by a border</li>
+          <li>Absolute ownership based on national identity</li>
+          <li>Migration = deviant crossing of a natural divide</li>
+          <li>Borders as exclusionary limits between independent entities</li>
+        </ul>
+      </div>
+      <div class="compare-col c2">
+        <h4>Watershed Model (alternative) <span class="src src-slide">Slides</span></h4>
+        <ul>
+          <li>Territory is made through socio-ecological relations — "not a given, bounded landscape but shaped by land formation, vegetation, animals/humans"</li>
+          <li>Not absolute ownership but dynamic entitlements</li>
+          <li>Border = interconnected edge, not exclusionary limit</li>
+          <li>Divide is fuzzy — connection between interdependent entities</li>
+          <li>Territory as "plural and subject to overlapping legitimate claims"</li>
+        </ul>
+      </div>
+    </div>
+    <div class="callout">
+      <div class="callout-label">Narrative inversion (Ochoa Espejo, from slides)</div>
+      <div class="callout-text">Dominant narrative: "We have these two sets of really different people. Because of that difference there needs to be a border." Alternative: "There were all kinds of people, and many of them moved around. But then, rulers started making territorial claims and borders. And now there are two distinct nations and border crossings are cumbersome." The nation and the distinct "peoples" are products of border-making, not its cause.</div>
+    </div>
+  </div>
+
+  <div class="content-block">
+    <h3>Borderlands and the Paradoxes of Border Policing <span class="src src-slide">Slides</span></h3>
+    <div class="fact-list">
+      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Borderlands as zones, not lines:</strong> Long histories of cultural and economic linkages. Often more connected than two regions within the same country. Borderland economies: legal/formal and illegal/informal flows where the "border gradient" is a major business. Strong state presence. "From border checkpoints to border assemblages" — practices that take place away from the border itself.</div></div>
+      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Paradox 1 — Stricter borders make illicit trade more profitable:</strong> Higher tariffs/restrictions raise the value of smuggled goods. "Placing more restrictions on border trade can make it more profitable." Especially for illicit trade including human trafficking.</div></div>
+      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Paradox 2 — Stricter borders keep people in:</strong> Human mobility across borders comprises circular migration — seasonal back-and-forth. "More restrictive policies can result in more people staying (rather than going back)." Rather than "keeping people out," stricter borders ironically can result in "keeping people in."</div></div>
+    </div>
+  </div>
+
+  <div class="content-block">
+    <h3>Migration and Citizenship <span class="src src-slide">Slides</span></h3>
+    <div class="fact-list">
+      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Society is much more diverse than citizen/non-citizen:</strong> Registered citizens · Naturalized foreign citizens · Foreign citizens with firm resident status (incl. EU citizens) · Refugees and asylum-seekers including stateless people · All kinds of variations and in-betweens.</div></div>
+      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>If rights = function of citizenship status, non-citizens have no rights:</strong> Stateless people lack legal personhood altogether — "clearly too limited a view." This has profound implications for human rights law and for how we conceptualize citizenship's scope.</div></div>
+      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Key conclusions: <span class="src src-slide">Slides</span></strong> States are not containers. Citizenship is not binary membership. Citizenship is often like a claim rather than a status. Even people not registered as citizens can make claims. "Acts of citizenship" — deeds through which actors constitute themselves as subjects of rights.</div></div>
+    </div>
+  </div>
+
+  <div class="content-block">
+    <h3>Key Authors</h3>
+    <div class="authors-grid">
+      <span class="author-chip">Anderson (1983) — imagined communities <span class="src src-pdf">PDF</span></span>
+      <span class="author-chip">Chatterjee (1993) — anti-colonial critique <span class="src src-pdf">PDF</span></span>
+      <span class="author-chip">Brubaker (2015) — politics of membership <span class="src src-pdf">PDF</span></span>
+      <span class="author-chip">Cooper (2018) — citizenship as struggle <span class="src src-pdf">PDF</span></span>
+      <span class="author-chip">Isin (2009) — acts of citizenship <span class="src src-pdf">PDF</span></span>
+      <span class="author-chip">Veena Das — citizenship as claim <span class="src src-slide">Slides</span></span>
+      <span class="author-chip">Ochoa Espejo (2020) — borders as watersheds <span class="src src-pdf">PDF</span></span>
+    </div>
+  </div>
+
+  <div class="exam-section">
+    <h3>Practice &amp; Exam Questions</h3>
+    <div class="exam-q knowledge">
+      <div class="q-type">Knowledge Question</div>
+      <div class="q-text">Explain Engin Isin's concept of "acts of citizenship." How does it challenge the standard legal understanding of citizenship? Give one example.</div>
+      <button class="hint-btn" onclick="toggleHint(this)"><span class="hint-arrow">▶</span> Hint for an answer</button>
+      <div class="hint-answer">Standard legal view: citizenship = status conferred by the state granting rights and duties — binary (you have it or you don't). Isin's intervention (from PDF + slides) shifts the question from "who is a citizen?" to "what makes a citizen?" An "act of citizenship" is a deed by which someone constitutes themselves as a rights-bearing subject, even without formal status. Example: sans papier (undocumented migrant) activists in France who organized, demonstrated, and made rights-claims were performing citizenship without being legal citizens. Or: refugee activism — through positioning and activism, refugees construct themselves as right-bearing subjects. Key shift: citizenship becomes a practice and performance, not just a legal category — people excluded from formal citizenship can enact it through political action, thereby challenging and potentially transforming what citizenship means.</div>
+    </div>
+    <div class="exam-q knowledge">
+      <div class="q-type">Knowledge Question</div>
+      <div class="q-text">What is Partha Chatterjee's (1993) critique of Anderson's theory of the nation? What does he argue instead?</div>
+      <button class="hint-btn" onclick="toggleHint(this)"><span class="hint-arrow">▶</span> Hint for an answer</button>
+      <div class="hint-answer">Anderson argued that nationalism is a "modular" form — available for postcolonial societies to adopt (like a template). Chatterjee's critique: "If nationalisms in the rest of the world have to choose their imagined community from certain 'modular' forms already made available to them by Europe and the Americas, what do they have left to imagine? Even our imagination must be forever colonized." His counter: in India, anticolonial nationalism created its own domain of sovereignty BEFORE the political battle for independence — there were spaces escaping British control (spiritual sphere, family), many competing languages and struggles, and cultural forms that were modern yet distinctly non-Western. "There is not one modernity but many." Source: Chatterjee PDF.</div>
+    </div>
+    <div class="exam-q essay">
+      <div class="q-type">Essay Question</div>
+      <div class="q-text">Critically compare the "desert island" and "watershed" models of borders (Ochoa Espejo). What are the implications of each model for how we think about migration and citizenship?</div>
+      <button class="hint-btn" onclick="toggleHint(this)"><span class="hint-arrow">▶</span> Hint for an answer</button>
+      <div class="hint-answer">Desert island model (dominant, from slides): territory is a fixed bounded space claimed by a nation; the border is a natural limit separating two distinct peoples; migration = movement to be managed. This naturalizes national borders and treats cross-border movement as inherently exceptional or problematic. Watershed model (Ochoa Espejo PDF, from slides): territory is made through ongoing socio-ecological relations — "shaped by land formation, vegetation, animals/humans." Borders are interconnected edges between interdependent entities, not exclusionary limits. Territory is "plural and subject to overlapping legitimate claims." This treats mobility as normal and primary. Narrative inversion from slides: the dominant story says "different peoples → border → manage crossings." The alternative says: "all kinds of people moved; rulers made territorial claims and borders; now two 'nations' exist." Implications for migration: in watershed model, migration is not deviant — people have always moved, borders were imposed on existing patterns. The "problem" of migration is partly a product of the border regime itself. Paradoxes of border policing (from slides) empirically support this: stricter borders → more illicit trade + more people staying permanently. For citizenship: if borders don't divide naturally distinct peoples, citizenship as national membership is harder to justify as the primary basis for rights distribution — supporting Isin's and Das's arguments about citizenship as practice and claim.</div>
+    </div>
+  </div>
+</div>
+
+
+  <div class="hero">
+    <div class="lecture-badge">Session 03 · 24 Feb 2026</div>
+    <h2>Citizenship &amp; Borders</h2>
+    <p class="subtitle">What is citizenship beyond legal status? What are borders beyond lines on a map? And how does migration expose both concepts' instabilities?</p>
+    <div class="meta-pills">
+      <span class="meta-pill">Isin 2009 — acts of citizenship</span>
+      <span class="meta-pill">Brubaker 2015</span>
       <span class="meta-pill">Das — citizenship as claim</span>
       <span class="meta-pill">Cooper 2018</span>
       <span class="meta-pill">Ochoa Espejo 2020</span>
@@ -1143,6 +1698,114 @@
     <p class="subtitle">What happens at the cracks of the international system? Examining states that exist without recognition and citizenship that exists without a recognized state.</p>
     <div class="meta-pills">
       <span class="meta-pill">Sosnowski &amp; Klem 2024</span>
+      <span class="meta-pill">Grzybowski &amp; Klem (EJIR forthcoming)</span>
+      <span class="meta-pill">Constantinou et al. 2024</span>
+      <span class="meta-pill">Berg &amp; Kuusk 2010</span>
+      <span class="meta-pill">Self-determination</span>
+    </div>
+  </div>
+
+  <div class="overview-card">
+    <h3>Mind Map</h3>
+    <div class="mind-map-grid">
+      <div class="mind-node"><div class="node-label">De Facto State</div><div class="node-text">Controls territory + has institutions but lacks international recognition · TRNC, LTTE, Somaliland, Abkhazia etc.</div></div>
+      <div class="mind-node"><div class="node-label">Bootstrapping</div><div class="node-text">Sovereignty is self-validating — indirect validation by other actors (UNHCR, courts) accumulates into gradual recognition</div></div>
+      <div class="mind-node"><div class="node-label">De Facto Citizenship</div><div class="node-text">Documents and identity provided by unrecognized states — create real legal effects despite formal invalidity</div></div>
+      <div class="mind-node"><div class="node-label">Self-determination</div><div class="node-text">Both a right (ICCPR Art.1) and a problem — can legitimize colonial settler projects or new chains of oppression</div></div>
+    </div>
+  </div>
+
+  <div class="content-block">
+    <h3>The Fallacy of the Map <span class="src src-slide">Slides</span></h3>
+    <p>The sovereign state is supposed to have: legitimate authority over its people, full control over territory and a monopoly of violence, and mutual acceptance between sovereign states. But the actual political landscape is much more complicated — <em>we know the map is a fallacy</em>.</p>
+    <div class="fact-list">
+      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Diverse constellations — from slides:</strong> Government in exile · Governing insurgency · Internationally authorised but incompletely recognised and severely hampered state · Now-defeated satellite state · De facto state · Satellite state · Unrecognised but highly accepted. Each has a different relationship to the international system.</div></div>
+      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Class exercise on legitimacy: <span class="src src-slide">Slides</span></strong> For each entity in small groups, students assess: What status under international law? Does it have an internationally endorsed right to self-determination? Does it have (a degree of) international recognition? Does it control territory? Does it provide rudimentary governance? Does it have a democratically legitimised form of government? Is it independent or a satellite of a patron state?</div></div>
+      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Example used in class — Abkhazia: <span class="src src-slide">Slides</span></strong> "Left-over fragment of the Soviet Union. But part of Georgia under international law. No internationally endorsed right to self-determination. Recognised by Russia (and a few allies). Elaborate and stable governance structures, monopoly of violence, services, ID documents." — Illustrates how existing criteria pull in different directions.</div></div>
+      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>An invitation, not a problem:</strong> De facto states should be approached not just as anomalies to be resolved but as margins of the global order that raise important questions and inspiring ideas about sovereignty, nations, states, citizenship, and borders.</div></div>
+    </div>
+  </div>
+
+  <div class="content-block">
+    <h3>Legal Identity in a Looking-Glass World (Sosnowski &amp; Klem, 2024) <span class="src src-pdf">PDF</span></h3>
+    <p>Published in <em>Citizenship Studies</em>, Vol. 27, No. 7. Introductory article for a special issue on legal identity in aspirant states. Opens with the Alice in Wonderland caterpillar asking "Who are you?" — a question that captures the fundamental challenge facing people whose documents come from states that officially don't exist.</p>
+    <div class="fact-list">
+      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Core argument: <span class="src src-pdf">PDF</span></strong> These aspirant states "are not a set of problems to be redressed by integrating these anomalous spaces into the international order with better governance or juridical disambiguation. Rather, legal identity documents issued by aspirant states raise more fundamental questions about contemporary citizenship regimes in general and about the way law and state authority are constructed and reproduced."</div></div>
+      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Referential chains across multiple states: <span class="src src-slide">Slides</span></strong> People may migrate to a third country (and gain rights there) via aspirant state → patron state → destination state → parent state. Each link in this chain involves documents from the aspirant state being (partially) accepted or rejected. The referential chain shows how "limited" recognitions multiply into broader effects.</div></div>
+      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>The central paradox:</strong> On the one hand: an "illegal" state cannot and should not produce legal status — documents are formally void. On the other hand: these people exist. Analytically, it is insufficient to say their documents are void. Legally and morally, we cannot tolerate statelessness — there is no space outside the human rights framework. This forces a politically informed analysis of everyday practices rather than formalistic legal perspective.</div></div>
+    </div>
+  </div>
+
+  <div class="content-block">
+    <h3>Bootstrapping Sovereignty (Grzybowski &amp; Klem, EJIR forthcoming) <span class="src src-slide">Slides</span></h3>
+    <div class="def-box">
+      <div class="def-label">Core argument (from slides)</div>
+      <div class="def-text">Claims to state sovereignty have performative effects when picked up in circulating attributions, including unwitting ones. Functional workarounds and interim arrangements afford limited "placeholder exceptions" which tend to be reiterated in other situations, leading to consequential expansions with knock-on effects. Sovereignty is thus bootstrapped as a self-validating status assumption.</div>
+    </div>
+    <div class="fact-list">
+      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Placeholder dynamics:</strong> UNHCR issuing a "Person of Concern" designation to Rishad in TRNC — brackets the sovereignty dispute and treats the de facto state as if it were a state for limited refugee purposes. These brackets accumulate and lead to knock-on recognitions.</div></div>
+      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Examples span cases: <span class="src src-slide">Slides</span></strong> Northern Cyprus, Palestine, Tamil Tigers, Syrian opposition governments — in each case, partial/limited recognition by specific actors (UN, other states, international courts) has built up over time through the bootstrapping logic.</div></div>
+      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Bootstrapping can also falter:</strong> When validations are suspended (international community withdraws from negotiations), accumulating recognitions unravel. Explains why de facto states invest heavily in performing sovereignty — each performance is a bid for validation that could bootstrap further recognition.</div></div>
+    </div>
+  </div>
+
+  <div class="content-block">
+    <h3>Reimagining Self-Determination (Constantinou et al., 2024) <span class="src src-pdf">PDF</span></h3>
+    <p>Published in <em>Political Geography</em>. Re-envisions self-determination from three angles: decoloniality, intersectionality, and relationality. Self-determination has a "Janus-faced relationship with colonialism" — it has been used to deliver independence AND to legitimize settler colonialism.</p>
+    <div class="three-col">
+      <div class="compare-col c1">
+        <h4>Decolonial angle <span class="src src-pdf">PDF</span></h4>
+        <ul>
+          <li>Kurdish (Iraq/Kurdistan): need to question the state as inherently oppressive — having one's own state is no guarantee against oppression</li>
+          <li>Ethiopian/Oromia: struggles against internal colonialism</li>
+          <li>Democratic boundary problem: new state in name of liberation → new chain of oppression</li>
+        </ul>
+      </div>
+      <div class="compare-col c2">
+        <h4>Intersectional angle <span class="src src-pdf">PDF</span></h4>
+        <ul>
+          <li>Karen (Myanmar): "Karen National Union (KNU) peace park" — a space where Myanmar state and ethnic Bamarization are kept out; two arms of world-making: people-state AND humans-nature</li>
+          <li>Resources, environments, climate alongside political independence</li>
+        </ul>
+      </div>
+      <div class="compare-col c3">
+        <h4>Relational angle <span class="src src-pdf">PDF</span></h4>
+        <ul>
+          <li>Indigenous groups (Greenland, Sápmi, Canada): self-determination as freedom from domination, from the state and otherwise</li>
+          <li>Four types of integrity: territorial, cultural, collective/individual, and the land itself</li>
+          <li>Cultural and ecological dimensions of self-determination</li>
+        </ul>
+      </div>
+    </div>
+    <div class="callout">
+      <div class="callout-label">Key reframing (from PDF)</div>
+      <div class="callout-text">"Re-imagining self-determination as a vision, a practice as well as a right." The conventional jurisprudence and international legalism framings have "in many ways hampered its emancipatory potential." Alternative: self-determination "beyond the realm of rights, allowing us to reimagine self-determination as a vision and practice, and to recover and reconceptualize the hopeful, emancipatory and aspirational politics that have always underpinned self-determination."</div>
+    </div>
+  </div>
+
+  <div class="exam-section">
+    <h3>Practice &amp; Exam Questions</h3>
+    <div class="exam-q knowledge">
+      <div class="q-type">Knowledge Question</div>
+      <div class="q-text">What is a "de facto state"? What is the central paradox of de facto citizenship, as described by Sosnowski and Klem (2024)?</div>
+      <button class="hint-btn" onclick="toggleHint(this)"><span class="hint-arrow">▶</span> Hint for an answer</button>
+      <div class="hint-answer">A de facto state controls a territory and has institutional capacity (administering services, issuing documents, exercising coercive force) but lacks international recognition as a sovereign state. Examples: TRNC, Somaliland, LTTE-controlled northeast Sri Lanka, Abkhazia. The central paradox (from Sosnowski &amp; Klem PDF): on one hand, an "illegal" state cannot and should not produce legal status — documents are formally void in international law. On the other hand, these people exist. "These aspirant states are not a set of problems to be redressed by integrating anomalous spaces into the international order" — rather their documents raise fundamental questions about how law and state authority are constructed and reproduced. Analytically, treating their documents as void is insufficient; morally, statelessness is intolerable. This forces a politically informed analysis of everyday practices rather than formalistic legal perspective (referential chains, bootstrapping logic).</div>
+    </div>
+    <div class="exam-q essay">
+      <div class="q-type">Essay Question</div>
+      <div class="q-text">Grzybowski and Klem argue that sovereignty is "bootstrapped." Explain this argument. How does it challenge the conventional understanding of sovereignty as a binary status?</div>
+      <button class="hint-btn" onclick="toggleHint(this)"><span class="hint-arrow">▶</span> Hint for an answer</button>
+      <div class="hint-answer">Conventional view: sovereignty is binary — either a state has it (recognized, full authority) or it doesn't. Bootstrapping argument (from slides + forthcoming EJIR article): sovereignty claims have performative effects when picked up in circulating attributions, including unwitting ones. When actors — even non-state actors, UN field offices, international courts — treat an aspirant state as if it were a state for limited purposes (accepting documents, delineating jurisdiction), they create "placeholder exceptions." These exceptions tend to be reiterated in other situations, leading to consequential expansions with knock-on effects. Sovereignty is thus bootstrapped — each small act of de facto recognition adds to a cumulative claim. Example: UNHCR "Person of Concern" designation for Rishad in TRNC indirectly validates TRNC's state-like authority for refugee purposes. This challenges binary view because sovereignty is not given or withheld all at once but constructed gradually and selectively through practice. Bootstrapping can also falter when validations are suspended — showing that de facto sovereignty is not stable but continuously reproduced. This connects to Mitchell's "state as effect" (S2): sovereignty too is an effect of practices, not a pre-given status.</div>
+    </div>
+  </div>
+</div>
+
+  <div class="hero">
+    <div class="lecture-badge">Session 04 · 3 Mar 2026</div>
+    <h2>De Facto States &amp; De Facto Citizenship</h2>
+    <p class="subtitle">What happens at the cracks of the international system? Examining states that exist without recognition and citizenship that exists without a recognized state.</p>
+    <div class="meta-pills">
+      <span class="meta-pill">Sosnowski &amp; Klem 2024</span>
       <span class="meta-pill">Grzybowski &amp; Klem (forthcoming)</span>
       <span class="meta-pill">Constantinou et al. 2024</span>
       <span class="meta-pill">Berg &amp; Kuusk 2010</span>
@@ -1242,6 +1905,124 @@
 
 <!-- SESSION 5 -->
 <div class="section" id="s5">
+  <div class="hero">
+    <div class="lecture-badge">Session 05 · 10 Mar 2026</div>
+    <h2>Case Study: Cyprus</h2>
+    <p class="subtitle">State authority, legality, and citizenship across the four jurisdictions of a divided island — and what this tells us about the limits of formal legal frameworks. Session also introduces Assignment 1 (group, due 16 March 6PM; simulation 17 March online).</p>
+    <div class="meta-pills">
+      <span class="meta-pill">TRNC</span>
+      <span class="meta-pill">Four jurisdictions</span>
+      <span class="meta-pill">Achiri &amp; Klem 2024</span>
+      <span class="meta-pill">Klem 2025 (PoLAR)</span>
+      <span class="meta-pill">Hatay 2025</span>
+      <span class="meta-pill">Sosnowski &amp; Klem 2024</span>
+    </div>
+  </div>
+
+  <div class="overview-card">
+    <h3>Mind Map</h3>
+    <div class="mind-map-grid">
+      <div class="mind-node"><div class="node-label">Four jurisdictions</div><div class="node-text">Republic of Cyprus (RoC) · TRNC · UN Buffer Zone (Green Line) · UK Sovereign Base Areas</div></div>
+      <div class="mind-node"><div class="node-label">TRNC Problem</div><div class="node-text">Recognized only by Turkey · Produces legal documents unrecognized internationally → creative workarounds needed</div></div>
+      <div class="mind-node"><div class="node-label">Migrants in TRNC</div><div class="node-text">TRNC's ambiguous status creates loopholes but also precarity — Achiri &amp; Klem: state neglect + legal ambiguity</div></div>
+      <div class="mind-node"><div class="node-label">Everyday normalcy</div><div class="node-text">Life continues on top of unresolved fundamentals — people study, marry, work, migrate across a divided island</div></div>
+    </div>
+  </div>
+
+  <div class="content-block">
+    <h3>Course Recap — Diverse Constellations <span class="src src-slide">Slides</span></h3>
+    <p>Session 5 takes stock of the course so far. The session revisits the taxonomy of non-standard state constellations from S4 and asks how they become interconnected with other (recognised) states — and what consequences their uncertain validity has for the lives of the people who carry their documents.</p>
+    <div class="callout">
+      <div class="callout-label">Key question from session 5 (slides)</div>
+      <div class="callout-text">"What consequences do these documents have for the lives of the people who carry them?" — The session uses life history interviews from TRNC to answer this. TRNC assigns citizenship to its subjects and provides legal identity documents. These are recognised by Turkey (and a few associated states) but not by the rest of the world — creating "all kinds of problems." Both the state (TRNC) and its inhabitants seek creative workarounds to serve their needs (e.g., borrowing legal status from other states).</div>
+    </div>
+  </div>
+
+  <div class="content-block">
+    <h3>The Four Jurisdictions of Cyprus <span class="src src-slide">Slides</span></h3>
+    <div class="fact-list">
+      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Republic of Cyprus (RoC):</strong> Internationally recognised EU member-state. Controls the southern part of the island. Claims sovereignty over the entire island including the north. The dominant legal reference point for all citizenship matters on the island.</div></div>
+      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Turkish Republic of Northern Cyprus (TRNC):</strong> Declared independence in 1983, recognised only by Turkey. Controls ~northern third of the island. Produces its own documents, citizenship, legal system — none internationally valid except in Turkey. An "interstitial" status that creates "a convoluted legal landscape" (Achiri &amp; Klem).</div></div>
+      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>UN Buffer Zone (Green Line):</strong> 180km demilitarised zone monitored by UNFICYP. Nicosia is divided by the buffer zone — the last divided capital in Europe. Crossing at designated checkpoints. A zone of sovereign exception governed by neither state.</div></div>
+      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>UK Sovereign Base Areas (Akrotiri and Dhekelia):</strong> Retained by the UK upon Cyprus's independence in 1960. Military territory with their own legal regimes. Not part of the Republic of Cyprus, not part of the EU. A remnant of colonial sovereignty on a postcolonial island.</div></div>
+    </div>
+  </div>
+
+  <div class="content-block">
+    <h3>Everyday Normalcy on Top of Unresolved Fundamentals <span class="src src-slide">Slides</span></h3>
+    <p>A key concept from session 5 and throughout the Cyprus work: life continues despite the political deadlock. There is "quite a bit of scholarship on citizens of TRNC" (Bryant, Hatay, Navaro, Constantinou, Loizides) studying citizenship constellations and mobility in a divided island where people shop, study, marry, and migrate across jurisdictions that officially don't recognise each other.</p>
+    <div class="def-box">
+      <div class="def-label">From Rebecca Bryant — Sovereignty in Drag (from slides)</div>
+      <div class="def-text">"Everyday normalcy on top of unresolved fundamentals." The Ledra Street shopping strip in Nicosia was split by the buffer zone and reopened in 2008 after almost 45 years of closure. "Today, if you walk into the island's north, you enter a realm in which the so-called fake becomes almost indistinguishable" from the real. Counterfeit goods, brand-name knock-offs — a realm where "you cross the checkpoint and enter" a space where the real and fake are blurred. Sovereignty "in drag."</div>
+    </div>
+  </div>
+
+  <div class="content-block">
+    <h3>Three Life Histories — Different Effects of the Same Ambiguity <span class="src src-slide">Slides</span></h3>
+    <div class="three-col">
+      <div class="compare-col c1">
+        <h4>Deniz</h4>
+        <ul>
+          <li>Cypriot mother + Turkish father</li>
+          <li>Lives and works in TRNC</li>
+          <li>RoC denies her citizenship rights despite mother's RoC birth certificate</li>
+          <li>In long-term relationship with a Greek-Cypriot man in the south</li>
+          <li>"You know, it is already my right. I don't have to do all these things to get my citizenship." — If she applies for a registered partnership, it will be public news; she must wait 6 years and check all boxes for citizenship she is entitled to.</li>
+        </ul>
+      </div>
+      <div class="compare-col c2">
+        <h4>Defne</h4>
+        <ul>
+          <li>Turkish parents — lived and studied in Turkey</li>
+          <li>Does not have a Turkish passport (arrested, extradited to TRNC)</li>
+          <li>Outstanding arrest warrant in Turkey</li>
+          <li>Trapped between TRNC and Turkish legal systems that neither accept each other nor protect her</li>
+          <li>Needs TRNC and RoC documents simultaneously but is blocked from both</li>
+        </ul>
+      </div>
+      <div class="compare-col c3">
+        <h4>Rishad</h4>
+        <ul>
+          <li>Left a war-torn Middle Eastern country to study; fled war</li>
+          <li>Documents expired → arrested and imprisoned in TRNC</li>
+          <li>Released through UNHCR "Person of Concern" designation — a de facto legal status within a de facto state</li>
+          <li>"Nothing is ever certain. I cannot leave the TRNC and come back. I will always want to come back. I spent many years of my life here." — Bootstrapped status, precarious and conditional</li>
+        </ul>
+      </div>
+    </div>
+    <div class="callout">
+      <div class="callout-label">Central contradiction (from slides)</div>
+      <div class="callout-text">On the one hand: an "illegal" state cannot (and should not be allowed to) produce legal status, citizenship, legal identity documents. On the other hand: these people exist. Analytically it is insufficient to say their documents and citizenships are void. Legally (morally), we cannot tolerate statelessness — there is no space outside the human rights framework. "The complexities of the 'Cyprus problem' are no excuse for state neglect" (Achiri &amp; Klem).</div>
+    </div>
+  </div>
+
+  <div class="content-block">
+    <h3>Forced Migration and the Fractured TRNC (Achiri &amp; Klem, 2024) <span class="src src-pdf">PDF</span></h3>
+    <p>Published in <em>Migration</em> journal. Policy brief by Achiri and Klem from the PRIO Cyprus Centre. Based on life history interviews within the project "Legal identity under insurgencies and unrecognised states."</p>
+    <div class="fact-list">
+      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Case of Amjad:</strong> Kurdish-origin man in Turkey, faced arrests and detention for accusations of Kurdish separatist support. Cannot bear another prison sentence → boards flight to Ercan Airport (TRNC) in December 2022 → climbs down from the rampart wall of Nicosia → walks across the Green Line buffer zone → applies for asylum at the Republic of Cyprus checkpoint.</div></div>
+      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>The convoluted legal landscape</strong> in Cyprus complicates migration dynamics. A formalistic legal perspective impedes understanding of these dynamics. "We must adopt a politically informed analysis of the everyday practices through which legal norms and spaces are continuously shaped and reshaped."</div></div>
+      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Key argument:</strong> "The contested legal-political landscape of Cyprus does not absolve the governments of the Republic of Cyprus nor the TRNC, nor the UNHCR, from their responsibilities to asylum-seekers and refugees. The complexities of the 'Cyprus problem' are no excuse for state neglect."</div></div>
+    </div>
+  </div>
+
+  <div class="exam-section">
+    <h3>Practice &amp; Exam Questions</h3>
+    <div class="exam-q knowledge">
+      <div class="q-type">Knowledge Question · exam example from slides</div>
+      <div class="q-text">What are the four jurisdictions on the island of Cyprus? Explain for each jurisdiction why it comprises an "exception" to the normal rules of sovereign statehood.</div>
+      <button class="hint-btn" onclick="toggleHint(this)"><span class="hint-arrow">▶</span> Hint for an answer</button>
+      <div class="hint-answer">1. Republic of Cyprus (RoC): internationally recognised EU member-state that claims sovereignty over the entire island but doesn't control the north — exception: sovereignty claim and territorial control are misaligned. 2. TRNC: controls territory and has institutions but recognised only by Turkey — documents not internationally valid, inhabitants have "de facto legal status within a de facto state" — exception: institutional capacity without recognition. 3. UN Buffer Zone (Green Line): 180km demilitarised zone monitored by UNFICYP, crossing only at designated checkpoints — exception: sovereignty vacuum administered by an international organisation, neither RoC nor TRNC. 4. UK Sovereign Base Areas (Akrotiri and Dhekelia): retained British military territory on a postcolonial island, not part of the Republic of Cyprus, not in the EU — exception: colonial-era sovereign enclaves persisting on a decolonized island. Each jurisdiction challenges the Westphalian assumption of a unified, territorially bounded sovereign state exercising exclusive authority. Source: slides + Achiri &amp; Klem PDF.</div>
+    </div>
+    <div class="exam-q essay">
+      <div class="q-type">Essay Question</div>
+      <div class="q-text">Using the cases of Deniz, Defne, and Rishad in Cyprus, discuss how the divided status of the island creates different effects for different people. What does this tell us about citizenship and sovereignty more broadly?</div>
+      <button class="hint-btn" onclick="toggleHint(this)"><span class="hint-arrow">▶</span> Hint for an answer</button>
+      <div class="hint-answer">The three life histories show how the same legal ambiguity affects differently positioned people in radically different ways. Deniz: formally entitled to RoC citizenship through her mother but denied it — the legal framework is weaponized against her despite her clear entitlement. Her relationship with a Greek-Cypriot man crosses the divide, making visibility dangerous. Defne: trapped between TRNC and Turkish legal systems that neither accept each other — she cannot use her Turkish papers (arrest warrant) nor TRNC papers (not internationally valid) nor RoC papers (not entitled). Rishad: has "a de facto legal status within a de facto state" — his protection depends entirely on UNHCR's willingness to bracket the sovereignty dispute (bootstrapping). Broader lessons: (1) Citizenship is not homogenous — the same formal framework produces radically different outcomes for differently positioned people (Isin, Cooper, Das). (2) Sovereignty is not binary — the TRNC case shows sovereignty operating in degrees and through practices (Grzybowski &amp; Klem bootstrapping). (3) "Everyday normalcy on top of unresolved fundamentals" (Bryant) — life continues despite political deadlock, but the deadlock has different effects depending on who you are. (4) The complexity of the Cyprus problem cannot justify state neglect — a normative conclusion from Achiri &amp; Klem. Sources: slides + multiple PDFs.</div>
+    </div>
+  </div>
+</div>
+
   <div class="hero">
     <div class="lecture-badge">Session 05 · 10 Mar 2026</div>
     <h2>Case Study: Cyprus</h2>
@@ -1398,14 +2179,14 @@
   </div>
 
   <div class="content-block">
-    <h3>What is Democracy? Foundational Questions</h3>
+    <h3>What is Democracy? Foundational Questions <span class="src src-slide">Slides</span></h3>
     <div class="def-box">
-      <div class="def-label">Working definition</div>
+      <div class="def-label">Working definition (from slides)</div>
       <div class="def-text">A system of government based on a representation of the views of the people governed by it. But: who decides what is representative? Which "views"? Which "people"? What if they don't agree?</div>
     </div>
     <div class="compare-grid">
       <div class="compare-col c1">
-        <h4>Electoral democracy (minimum)</h4>
+        <h4>Electoral democracy (minimum) <span class="src src-slide">Slides</span></h4>
         <ul>
           <li>Adequate electoral institutions</li>
           <li>Accountability and transparency</li>
@@ -1415,7 +2196,7 @@
         </ul>
       </div>
       <div class="compare-col c2">
-        <h4>Liberal democracy (plus)</h4>
+        <h4>Liberal democracy (plus) <span class="src src-slide">Slides</span></h4>
         <ul>
           <li>Restricted executive power</li>
           <li>Rule of law + independent judiciary</li>
@@ -1426,36 +2207,44 @@
         </ul>
       </div>
     </div>
-    <p style="font-size:13.5px;color:var(--text2)">Huntington's waves of democracy: Wave 1 (19th C–1920, North America/Europe) → Wave 2 (post-WWII, decolonization) → Wave 3 (1970s–, end of European/Latin American dictatorships, Soviet collapse). But the question is not just "more democracy" — it's "what kind of democracy?"</p>
-  </div>
-
-  <div class="content-block">
-    <h3>Radical Democracy: Mouffe &amp; Schmitt</h3>
-    <p>The "radical democracy" literature confronts a fundamental problem: democracy's founding is always itself undemocratic. Who decides who "the people" are? The democratic boundary problem — the demos must already exist to constitute itself through democratic procedures, but its constitution is necessarily pre-democratic.</p>
-    <div class="fact-list">
-      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Carl Schmitt's contribution:</strong> Politics is inherently antagonistic — the political always involves a distinction between friend and enemy. Democracy cannot be neutral or purely procedural; it always has a substantive content (who counts as part of the demos) that is necessarily exclusionary.</div></div>
-      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Mouffe's radical democracy:</strong> Accepts Schmitt's insight about antagonism but transforms it into a democratic project. Rather than eliminating antagonism (liberal dream) or embracing friend-enemy conflict (authoritarian tendency), radical democracy embraces "agonism" — treating opponents as legitimate adversaries with whom you contest, not enemies to be eliminated.</div></div>
-      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Implication:</strong> The "inherently undemocratic nature of democracy" means we need to continuously contest and expand the demos, rather than assuming a fixed "people" whose will is to be represented.</div></div>
-    </div>
-  </div>
-
-  <div class="content-block">
-    <h3>Aboriginal Australia: The Uluru Statement (Little, 2019)</h3>
-    <p>Australia was colonized under the legal fiction of <em>terra nullius</em> — empty land, no prior sovereign. The Mabo court case (1992) recognized "native title" for the first time. But this raises a fundamental question:</p>
+    <p style="font-size:13.5px;color:var(--text2)">Huntington's waves of democracy: Wave 1 (19th C–1920, North America/Europe) → Wave 2 (post-WWII, decolonization) → Wave 3 (1970s–, end of European/Latin American dictatorships, Soviet collapse). But the question is not just "more democracy" — it's "what kind of democracy?" (slides)</p>
     <div class="callout">
-      <div class="callout-label">The democratic boundary problem in practice</div>
-      <div class="callout-text">If there was no terra nullius, then can the institutions of the Australian state be considered legitimate or even legal? The "Apology" of 2008, the Uluru Statement from the Heart (2017) — these are Aboriginal demands for a voice, a treaty (Makarrata), and truth-telling. Little argues that "Makarrata" must not be appropriated into a benign settler discourse of reconciliation; the concept must retain its potential for substantive change in Indigenous-settler relations.</div>
+      <div class="callout-label">Connecting to the course — from slides</div>
+      <div class="callout-text">The session links directly to previous sessions: Citizenship is not singular but plural, not binary but gradational, not a fixed right but a contingent claim. Are all citizens equal along lines of gender, sexuality, class, race, disability, age, religion? How to square democratic principles with the fact citizenship is often not uniform? This is where the democratic boundary problem emerges — the demos must be defined before it can constitute itself democratically.</div>
     </div>
   </div>
 
   <div class="content-block">
-    <h3>The Rojava Experiment (PKK / Öcalan)</h3>
-    <p>After Öcalan's capture in 1999, the PKK underwent a fundamental transformation. After decades of national liberation struggle aimed at establishing a Kurdish state, it shifted toward "radical democracy" — and explicitly rejected the goal of a separate state.</p>
+    <h3>Radical Democracy: Mouffe &amp; Schmitt <span class="src src-pdf">PDF</span></h3>
+    <p>The "radical democracy" literature (Mouffe, populism &amp; radical democracy; Schmitt, The Political) confronts a fundamental problem: democracy's founding is always itself undemocratic. The democratic boundary problem — the demos must already exist to constitute itself through democratic procedures, but its constitution is necessarily pre-democratic.</p>
     <div class="fact-list">
-      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Intellectual basis:</strong> Murray Bookchin's democratic confederalism and eco-anarchism. The state as the source of all evil — separatism would just reproduce the same oppressive structure in Kurdish form.</div></div>
-      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Rojava (from 2012–14):</strong> Formally declared autonomous by PYD in 2014. Key principles: non-severance from Syria but autonomous governance; bottom-up democratic architecture; inclusion of all inhabitants regardless of ethnicity; elaborate education infrastructure; explicit feminist agenda and ecological sustainability; protection by Kurdish militia (and US military).</div></div>
-      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>PKK's three political projects:</strong> Democratic republic (within existing states), Democratic confederalism (multi-ethnic network governance), Democratic autonomy (local self-governance without state aspiration).</div></div>
-      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Connection to course:</strong> Rojava is both a de facto state and a deliberate experiment in NOT being a state — a direct challenge to the assumed logic of self-determination as an aspiration to sovereign statehood.</div></div>
+      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Carl Schmitt's contribution (from PDF Klem 2023 Demos at war):</strong> Politics is inherently antagonistic — the political always involves a distinction between friend and enemy. Democracy cannot be neutral or purely procedural; it always has a substantive content (who counts as part of the demos) that is necessarily exclusionary. "Antagonism as fundamental (not out of bounds)" — the political is defined by this distinction.</div></div>
+      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Mouffe's radical democracy (from slides + PDF):</strong> Accepts Schmitt's insight about antagonism but transforms it. Rather than eliminating antagonism (liberal dream) or embracing friend-enemy conflict (authoritarian tendency), radical democracy embraces "agonism" — treating opponents as legitimate adversaries, not enemies to be eliminated. The aim is not consensus but a democratic management of conflict.</div></div>
+      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Democratic boundary problem + citizenship (from slides):</strong> Like all political things, borders ultimately derive from the people they bound: the demos. So rather than hard historical criteria (uti possidetis, Montevideo criteria), demarcation must happen on the basis of democratic procedures such as a plebiscite. But this is self-referentially impossible — you need the demos before you can have the plebiscite. "This logical problem is known as the democratic boundary problem."</div></div>
+    </div>
+  </div>
+
+  <div class="content-block">
+    <h3>Aboriginal Australia: The Uluru Statement (Little, 2019) <span class="src src-pdf">PDF</span></h3>
+    <p>Australia was colonized under the legal fiction of <em>terra nullius</em> — empty land, no prior sovereign. The Mabo court case (1992) recognized "native title" for the first time. But this raises a fundamental question:</p>
+    <div class="fact-list">
+      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Background (from slides):</strong> Terra nullius as the basis of a settler colony. No "treaty." The Eddie Mabo court case on Mer (Murray Island) recognised "native title" — but then: if there was no terra nullius, can the institutions of the Australian state be considered legitimate or even legal? Meanwhile, enormous grievances occurred within human memory (forced assimilation, "stolen generation") and persist today (education inequality, incarceration rates, social conditions).</div></div>
+      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Little (2019) on Makarrata (from PDF):</strong> Context: indigenous activism (including the "Embassy" since the 1970s), the "Apology" of 2008, contentions over Truth, Treaty, and Voice. Little argues "Makarrata" must not be appropriated into a benign settler discourse of reconciliation — the concept's potential to inform substantive change must be preserved if it is to be realized.</div></div>
+    </div>
+    <div class="callout">
+      <div class="callout-label">Back to the democratic boundary problem (slides)</div>
+      <div class="callout-text">We return to the fundamental issues of the democratic boundary problem and the foundations of sovereignty. If the founding of Australian sovereignty was illegitimate (based on terra nullius), then what is the democratic legitimacy of all the institutions built on that foundation? The Uluru Statement demands go beyond "rights for a minority" to a fundamental reconstitution of the demos — including Aboriginal peoples as peoples with prior sovereign claims, not just as citizens within the existing order.</div>
+    </div>
+  </div>
+
+  <div class="content-block">
+    <h3>The Rojava Experiment (PKK / Öcalan) <span class="src src-pdf">PDF</span></h3>
+    <p>After Öcalan's capture in 1999, the PKK underwent a profound transformation. From national liberation struggle aimed at an independent Kurdish state → toward "radical democracy" based on the rejection of the state. Source: Akkaya &amp; Jongerden (2012), "Reassembling the Political: the PKK and the project of Radical Democracy," <em>European Journal of Turkish Studies</em>, 14.</p>
+    <div class="fact-list">
+      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Intellectual basis (from slides + PDF):</strong> Murray Bookchin's democratic confederalism and eco-anarchism. "The state as the source of all evil and thus the plight of separatism reproducing the same evil." The PKK reinvented itself ideologically — "gave shape to new forms of politics on the basis of an exploration of the concept of democracy."</div></div>
+      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Three political projects (from slides):</strong> Democratic republic (operating within existing states, seeking democratic rights), Democratic confederalism (multi-ethnic network governance without state aspiration), Democratic autonomy (local self-governance).</div></div>
+      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Rojava — formally declared autonomous 2014 (from slides):</strong> In 2012, an autonomous zone emerges in eastern Syria, tolerated by Assad's government. Non-severance from Syria but autonomous governance. Bottom-up democratic architecture. Inclusion of all inhabitants (regardless of ethnicity) as citizens. Elaborate infrastructure for education and awareness raising. Explicit agenda of feminism and ecological sustainability. Protection from Kurdish militia (YPG/YPJ) and US military presence. International solidarity from activists, artists, and intellectuals.</div></div>
+      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Connection to course (from slides):</strong> Rojava is both a de facto state AND a deliberate experiment in NOT being a state — a direct challenge to the assumed logic of self-determination as an aspiration to sovereign statehood. Connects to Constantinou et al. (S4): reimagining self-determination as a vision and practice.</div></div>
     </div>
   </div>
 
@@ -1503,7 +2292,7 @@
   </div>
 
   <div class="content-block">
-    <h3>From Performance to Performativity</h3>
+    <h3>From Performance to Performativity <span class="src src-slide">Slides</span></h3>
     <div class="compare-grid">
       <div class="compare-col c1">
         <h4>Goffman (1959) — Performance</h4>
@@ -1533,7 +2322,7 @@
   </div>
 
   <div class="content-block">
-    <h3>The LTTE's Sovereign Experiment (Klem, 2024)</h3>
+    <h3>The LTTE's Sovereign Experiment (Klem, 2024) <span class="src src-pdf">PDF</span></h3>
     <div class="fact-list">
       <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Sovereign mimicry:</strong> The LTTE duplicated government institutional forms — but not quite (cf. Bhabha's colonial mimicry). It mixed repertoires: national liberation, sublime violence, religiosity, sacrifice, leadership cult. "Our boys" transformed into an aspirant state formation.</div></div>
       <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Sovereign encroachment:</strong> Rather than replacing the state apparatus, the LTTE redeployed it. Existing institutions (Hindu temples, village societies, cooperatives, government departments) were brought into the LTTE's orbit. Co-opting government institutions or taking them on "remote control."</div></div>
@@ -1542,7 +2331,7 @@
   </div>
 
   <div class="content-block">
-    <h3>Post-Defeat Tamil Anti-Politics (ITAK/TNA)</h3>
+    <h3>Post-Defeat Tamil Anti-Politics (ITAK/TNA) <span class="src src-pdf">PDF</span></h3>
     <p>After the LTTE's military defeat in 2009, Tamil nationalist parties faced a paradox: participating in a democratic system that forecloses Tamil separatism. Three anti-political repertoires emerge:</p>
     <div class="fact-list">
       <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>I. Oath of allegiance politics:</strong> Voting as an act of allegiance, not policy preference — to attest being part of a Tamil nation with unfulfilled aspirations. Annual commemoration of SJV Chelvanayakam as national ritual. Diaspora referendums (2009-10) as symbolic sovereign acts.</div></div>
@@ -1595,7 +2384,7 @@
   </div>
 
   <div class="content-block">
-    <h3>Embodiment — The Concept</h3>
+    <h3>Embodiment — The Concept <span class="src src-slide">Slides</span></h3>
     <div class="fact-list">
       <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Bodies as relational:</strong> Not fixed entities but emerging through social, experiential, and material relationships. Bodies are not a canvas on which power is written — they are actors in the negotiation of power.</div></div>
       <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>The world through the body:</strong> Shifting attention from "having a body" to "being and doing bodies." The body as the means through which we learn, experience, and sense the world. This is different from treating the body as merely a field of action.</div></div>
@@ -1604,7 +2393,7 @@
   </div>
 
   <div class="content-block">
-    <h3>Foucault: Power Through the Body</h3>
+    <h3>Foucault: Power Through the Body <span class="src src-both">Both</span></h3>
     <div class="fact-list">
       <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Discipline (Discipline &amp; Punish, 1975):</strong> Power that produces docile bodies at the individual scale. Prisons designed to discipline and transform. The "micro-physics of power" — how the body becomes a locus of social control. More broadly: schools, hospitals, factories all operate through similar logics.</div></div>
       <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Bio-politics:</strong> Power extended to whole populations — managing life, birth rates, health, reproduction at the societal scale. Sex is the pivot between discipline (individual bodies) and bio-politics (populations).</div></div>
@@ -1613,7 +2402,7 @@
   </div>
 
   <div class="content-block">
-    <h3>Constable (1997) — Filipina Domestic Workers in Hong Kong</h3>
+    <h3>Constable (1997) — Filipina Domestic Workers in Hong Kong <span class="src src-pdf">PDF</span></h3>
     <p>Study of gendered, racialised, and classed labour in Hong Kong. Employer contracts regulated: curfew (home by 8 PM on days off), dress code (no skirts, shoulders covered), no jewellery, no perfume, hair cut short. "Two days later Christina's contract was abruptly terminated."</p>
     <div class="fact-list">
       <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Governing the body:</strong> Bodies and appearance closely regulated. Restrictions on movement and mobility. Control over sexuality and relationships. Constant visibility within the household. Clothing as a tool of control, mediation, and critique.</div></div>
@@ -1622,7 +2411,7 @@
   </div>
 
   <div class="content-block">
-    <h3>Aretxaga (1995) — The Dirty Protest</h3>
+    <h3>Aretxaga (1995) — The Dirty Protest <span class="src src-pdf">PDF</span></h3>
     <p>IRA prisoners lost political prisoner status in 1976 → denied normal clothes → refused to wear uniforms → "blanket protest" (nakedness). This led to the Dirty Protest (1978).</p>
     <div class="fact-list">
       <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>The dirty protest:</strong> Prisoners refused to use toilets — smearing cell walls with excrement. In 1980 female prisoners joined, adding menstrual blood. Transforming asexual, dirty, nude bodies into specifically gendered bodies of resistance.</div></div>
@@ -1632,7 +2421,7 @@
   </div>
 
   <div class="content-block">
-    <h3>Thinking Resistance — Theoretical Framework</h3>
+    <h3>Thinking Resistance — Theoretical Framework <span class="src src-slide">Slides</span></h3>
     <div class="fact-list">
       <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>James Scott, Weapons of the Weak (1985):</strong> Everyday resistance — foot-dragging, pilfering, gossip, feigned compliance. "Bricolage" — art of the weak. Resistance doesn't require open confrontation.</div></div>
       <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>De Certeau, The Practice of Everyday Life (1984):</strong> Tactics of the weak (improvised, opportunistic) vs. strategies of the powerful (institutionalized, systematic). Subaltern agency operates in the gaps of dominant power.</div></div>
@@ -1641,7 +2430,7 @@
   </div>
 
   <div class="content-block">
-    <h3>Collective Bodies: XR and Malafaia et al. (2025)</h3>
+    <h3>Collective Bodies: XR and Malafaia et al. (2025) <span class="src src-pdf">PDF</span></h3>
     <p>Extinction Rebellion protests in Finland and Portugal as a case of offline-online protest performance — bodies acting as tools of strategic visibility.</p>
     <div class="fact-list">
       <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Protests as visual and embodied phenomena:</strong> Beyond words and slogans. Visibility is strategic — bodies acting as tools of visibility for the movement. "Performance is what makes a movement move and helps it move others" (Eyerman, 2006).</div></div>
@@ -1694,7 +2483,7 @@
   </div>
 
   <div class="content-block">
-    <h3>Why Labour and Citizenship?</h3>
+    <h3>Why Labour and Citizenship? <span class="src src-pptx">PPTX</span></h3>
     <p>Labour is central to state formation and to how citizenship is constituted in Brazil. The working class is not naturally existing — it had to be "created." State-making is also the formation of a working class, to secure the monopoly of resources (taxation), define rights (civil, social, political), and manage populations.</p>
     <div class="quote-box">
       <blockquote>"Today, as far as the Constitution is concerned, the Nation has changed... The Constitution has changed in its drafting... it seeks to turn man into a citizen."</blockquote>
@@ -1703,7 +2492,7 @@
   </div>
 
   <div class="content-block">
-    <h3>The Carteira de Trabalho (Work Card)</h3>
+    <h3>The Carteira de Trabalho (Work Card) <span class="src src-pptx">PPTX</span></h3>
     <div class="fact-list">
       <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>What it is:</strong> Introduced by Getúlio Vargas's authoritarian New State in 1932. The CLT (Consolidation of Labour Laws, 1943) — one of the most important pieces of Brazilian social legislation — materializes in workers' and employers' hands as the carteira. It identifies workers and records the commodification of labour across time and space.</div></div>
       <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Surveillance function:</strong> Nation-states introduced work cards to identify the labour force, secure and control information, manage labour, health, and mobility — establishing identities, making workers "legible" to employers, the mill, the state. Bio-cards, stamps, barcodes, and ID labels track workers' bodies and workplace behaviour.</div></div>
@@ -1713,7 +2502,7 @@
   </div>
 
   <div class="content-block">
-    <h3>Differentiated Citizenship in Brazil</h3>
+    <h3>Differentiated Citizenship in Brazil <span class="src src-pptx">PPTX</span></h3>
     <p>Brazil's modern citizenship regime (post-Abolition, 1888) is one of <strong>differentiated citizenship</strong>: legal inclusion + social exclusion. An inegalitarian regime that legalizes difference rather than erasing it.</p>
     <div class="fact-list">
       <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Citizenship mediated through labour:</strong> Accessing the basket of social rights became associated with one's position in the labour market. Regulated occupations had rights; informal workers and rural workers did not. By defining citizenship through labour contracts, the state excluded large segments of the population — primarily poor, Black, and rural workers — from substantive citizenship.</div></div>
@@ -1723,7 +2512,7 @@
   </div>
 
   <div class="content-block">
-    <h3>Sugarcane Plantations — What the Carteiras Reveal</h3>
+    <h3>Sugarcane Plantations — What the Carteiras Reveal <span class="src src-pptx">PPTX</span></h3>
     <div class="fact-list">
       <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Expansion of formal employment = expansion of precarious proletariat:</strong> Formalisation did not end precarity — it formalized precarity. Typical work history: childhood labour in the fields → transition to adulthood → informal work → precarious formal contracts → gaps in social security → repeat.</div></div>
       <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Documented informality (moradores clandestinos):</strong> Workers with informal arrangements who are technically "residents" of the plantation but exist outside the formal system — their informality is documented by its absence in the carteira.</div></div>
@@ -1809,12 +2598,12 @@
   </div>
 
   <div class="content-block">
-    <h3>Context: The Sahel Crisis</h3>
+    <h3>Context: The Sahel Crisis <span class="src src-pptx">PPTX</span></h3>
     <p>The Sahel — stretching across Mali, Burkina Faso, Niger, Chad, and beyond — has seen a dramatic deterioration of state authority since the 2012 Malian crisis. Three overlapping dynamics: military coups ("khaki wave"), jihadist expansion (JNIM, IS-Sahel), and separatist movements (Tuareg/Azawad). The "Alliance des États du Sahel" (AES, 2023) united three junta-ruled states after expelling French/Western forces.</p>
   </div>
 
   <div class="content-block">
-    <h3>Key Analytical Concepts</h3>
+    <h3>Key Analytical Concepts <span class="src src-both">Both</span></h3>
     <div class="fact-list">
       <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Rebel governance (Arjona, Kasfir &amp; Mampilly, 2015):</strong> "The creation of institutions and practices by rebels that intend to shape the social, political, and economic life of civilians during civil war." Governance is not only a state prerogative — armed non-state actors also govern, often more immediately and intimately than the formal state.</div></div>
       <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Hybrid Political Orders (Boas &amp; Strazzari, 2020):</strong> "Complex, often kaleidoscopic political configurations that have shifted away from any aspiration to be monopolising systems of governance and patronage — best understood as a multitude of shifting alliances due to competition among networks." The Sahel is not a "failed state" (implying there was once a good state) but a hybrid political order from the start.</div></div>
@@ -1825,7 +2614,7 @@
   </div>
 
   <div class="content-block">
-    <h3>The Junta: Performative Statehood in Mali</h3>
+    <h3>The Junta: Performative Statehood in Mali <span class="src src-pptx">PPTX</span></h3>
     <p>The Malian junta illustrates how the course's concept of performative statehood applies to non-Western contexts. Armed groups simultaneously project, perform, and contest forms of authority. They emulate or mirror the state ("languages of stateness" — Hanssen &amp; Stepputat).</p>
     <div class="callout">
       <div class="callout-label">Historicity of the Sahel state</div>
@@ -1834,7 +2623,7 @@
   </div>
 
   <div class="content-block">
-    <h3>JNIM Jihadism — Governance Beyond the Stereotype</h3>
+    <h3>JNIM Jihadism — Governance Beyond the Stereotype <span class="src src-both">Both</span></h3>
     <div class="fact-list">
       <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>"There is no united Jihadism":</strong> "Governance" encompasses diverse practices which foster social embeddedness of insurgents in local communities — regulating and controlling social behaviour, their implantation in and regulation of local political economies, and clientelist logics connecting insurgents to local communities.</div></div>
       <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Relational view of authority and power:</strong> No singular project, goal, or ideology. Authority is constantly reproduced and reconceived — this is not a weakness but the very nature of how authority works in the Sahel. Reconfiguring mobility patterns by imposing an alternative regime of mobility.</div></div>
@@ -1885,7 +2674,7 @@
   </div>
 
   <div class="content-block">
-    <h3>Defining Gender</h3>
+    <h3>Defining Gender <span class="src src-slide">Slides</span></h3>
     <div class="fact-list">
       <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Standard definition:</strong> Our understanding of men and women and the differences between them; socially constructed characteristics, norms, roles, and relationships about that difference. Also includes people who don't identify as man/woman (non-binary) and those who do identify as one or the other but not as heterosexual (LGBTQ+).</div></div>
       <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Sex is also constructed:</strong> The body is not simply "biological reality" — following Butler, the very categories of sex are produced through cultural and political processes. "Sex not simply the reality → the body is also constructed. Gender not simply constructed → gender performance is not voluntary."</div></div>
@@ -1894,7 +2683,7 @@
   </div>
 
   <div class="content-block">
-    <h3>What is Feminism?</h3>
+    <h3>What is Feminism? <span class="src src-slide">Slides</span></h3>
     <p>The strive for gender equality — but this is immediately more complicated. Women becoming like men? Men becoming like women? Something different? And is it about men/women in Europe, in Mali, in Micronesia? Can feminism diverge from Western liberal assumptions about rights?</p>
     <div class="callout">
       <div class="callout-label">Poststructuralist feminism</div>
@@ -1903,7 +2692,7 @@
   </div>
 
   <div class="content-block">
-    <h3>Feminist International Relations (Cynthia Enloe, 2014)</h3>
+    <h3>Feminist International Relations (Cynthia Enloe, 2014) <span class="src src-slide">Slides</span></h3>
     <p>Feminist IR is not simply about exploring feminist issues within IR or advancing women's rights within the discipline. It is about unsettling the very fundaments of IR and inventing it anew. The question: what is international relations <em>about</em>?</p>
     <div class="fact-list">
       <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Standard IR:</strong> Geopolitics, military strategy, trade routes, political economy — the "macho stuff." States, armies, great powers, nuclear deterrence, diplomatic negotiations. Almost exclusively masculine entities and concerns.</div></div>
@@ -1913,7 +2702,22 @@
   </div>
 
   <div class="content-block">
-    <h3>Course Synthesis — The Three-Move Structure</h3>
+    <h3>Feminist Theories of the State and Nation (Kantola, 2015) <span class="src src-pdf">PDF</span></h3>
+    <p>From the <em>Oxford Handbook of Feminist Theory</em> (Disch &amp; Hawkesworth, eds.), Chapter "State, Nation" by Johanna Kantola, pp. 915–933. Keywords: feminist theories of the state, nation, nationalism, neoliberalism, homonationalism.</p>
+    <div class="fact-list">
+      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Canon of feminist engagement with the state:</strong> Liberal, radical, Marxist, Nordic, and poststructural feminist perspectives, plus new materialist and postcolonial feminist perspectives. The field has developed through critiquing each previous strand's limitations.</div></div>
+      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Two core commitments (from slides):</strong> (1) Reject essentialist notions about women and men and the state and nation. (2) Study the state/nation as entities that are perpetually reproduced through discourses, practices, or material circuits — connecting directly to Mitchell (S2) and the poststructuralist approach of S1.</div></div>
+      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Gendered biopolitics:</strong> The state's role in managing the life, health, and death of populations — e.g., through managing fertility rates, marriage and funeral rites, epidemics. This connects Foucault's bio-power (S1, S9) to feminist analysis: bio-power is gendered. The state governs populations partly through governing gender and sexuality.</div></div>
+      <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Gendered dimensions of core concepts (class exercise from slides):</strong> Students discuss what a gendered/feminist perspective on sovereignty, the state, the nation, citizenship, and borders would entail — both in terms of gendered dimensions in the "real" world AND the post-structural lens of femininity/masculinity applied to academic discourse itself.</div></div>
+    </div>
+    <div class="callout">
+      <div class="callout-label">Taking issue with masculine construction of knowledge (slides + Kantola PDF)</div>
+      <div class="callout-text">Feminist poststructuralism is "not simply about advancing emancipation" but "an exercise in poststructuralism — taking issue with masculine construction of academic discourse (knowledge and power)." The academic disciplines of IR, Political Science, and International Law themselves reproduce gendered assumptions — about what counts as political, what counts as an important object of study, whose experiences are treated as universal. This is why Feminist IR is about "unsettling the fundaments of IR and inventing it anew" (slides).</div>
+    </div>
+  </div>
+
+  <div class="content-block">
+    <h3>Course Synthesis — The Three-Move Structure <span class="src src-slide">Slides</span></h3>
     <div class="three-col">
       <div class="compare-col c1">
         <h4>1. Empirical challenges</h4>
@@ -1949,7 +2753,7 @@
   </div>
 
   <div class="content-block">
-    <h3>Alternative Angles on All Five Core Concepts</h3>
+    <h3>Alternative Angles on All Five Core Concepts <span class="src src-slide">Slides</span></h3>
     <div class="fact-list">
       <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>Sovereignty:</strong> Beyond the modern European state. Self-determination as vision (not just a legal right). Indigenous claims. The Beverley critique of monistic sovereignty. Agnew's sovereignty regimes.</div></div>
       <div class="fact-item"><div class="fact-icon"></div><div class="fact-text"><strong>The Nation:</strong> Alternative renditions of "imagined communities." Bounds of the demos — who is included? Radical democracy and its challenge to fixed notions of the people.</div></div>
@@ -1960,7 +2764,7 @@
   </div>
 
   <div class="content-block">
-    <h3>Contemporary Relevance</h3>
+    <h3>Contemporary Relevance <span class="src src-slide">Slides</span></h3>
     <div class="callout">
       <div class="callout-label">The WW2 order in crisis (2026)</div>
       <div class="callout-text">The post-WWII order — which gave extraordinary privileges to established states — has mutated into a system of collapsing norms and an almost boundless deployment of military violence by powerful states: a regression into unbounded sovereign violence; an ashamed racial hierarchy of nations; a tilting balance against states with foundations in international law; a hardening of exclusion even within communities of citizens; a further militarization of borders to curb racialized migration. The critical questions and conceptual reflections of this course are all the more relevant in this violent, troubled time.</div>
